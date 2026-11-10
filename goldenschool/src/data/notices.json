@@ -1,0 +1,53 @@
+[
+  {
+    "id": "not-1",
+    "title": "Admissions Open for Academic Session 2026-2027 (Classes 1 to 8)",
+    "category": "Admissions",
+    "date": "2026-11-01",
+    "description": "Registration and admission enquiries are now officially open for primary and upper primary classes. Parents can obtain application forms from the school administrative office or submit an online enquiry.",
+    "isImportant": true,
+    "downloadUrl": "#",
+    "published": true
+  },
+  {
+    "id": "not-2",
+    "title": "Annual Sports Meet & Athletic Events Schedule Announced",
+    "category": "Events",
+    "date": "2026-10-25",
+    "description": "The Annual School Sports Day will be celebrated at the campus playground. Inter-house track and field events, relay races, and award distributions will take place.",
+    "isImportant": false,
+    "downloadUrl": "#",
+    "published": true
+  },
+  {
+    "id": "not-3",
+    "title": "Parent-Teacher Interactive Meeting for Term Assessment",
+    "category": "Academic",
+    "date": "2026-10-18",
+    "description": "All parents and guardians are cordially invited to attend the quarterly parent-teacher meet to discuss student learning growth, attendance, and holistic development.",
+    "isImportant": true,
+    "downloadUrl": "#",
+    "published": true
+  },
+  {
+    "id": "not-4",
+    "title": "Special Workshop on Science Discovery & Environmental Awareness",
+    "category": "Academic",
+    "date": "2026-10-10",
+    "description": "Hands-on model demonstration and tree plantation drive organized for Classes 4 through 8 under the eco-club initiative.",
+    "isImportant": false,
+    "downloadUrl": "#",
+    "published": true
+  },
+  {
+    "id": "not-5",
+    "title": "Official Guidelines for Student Uniform & Winter Timings",
+    "category": "General",
+    "date": "2026-10-02",
+    "description": "Notice regarding regular winter school assembly timings (8:30 AM to 2:00 PM) and neat adherence to prescribed school uniform.",
+    "isImportant": false,
+    "downloadUrl": "#",
+    "published": true
+  }
+]
+

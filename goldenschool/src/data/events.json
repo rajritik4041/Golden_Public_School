@@ -1,0 +1,33 @@
+[
+  {
+    "id": "evt-1",
+    "title": "Annual Inter-Class Science & Craft Exhibition",
+    "date": "2026-11-28",
+    "time": "09:30 AM - 01:30 PM",
+    "venue": "School Central Hall & Campus Ground",
+    "category": "Academic",
+    "description": "An interactive exhibition featuring working science models, sustainable energy ideas, and creative handicrafts developed by students of Classes 3 through 8.",
+    "imageUrl": "https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "evt-2",
+    "title": "Grand Republic Day Celebration & Parade",
+    "date": "2027-01-26",
+    "time": "08:00 AM - 11:30 AM",
+    "venue": "School Assembly Ground",
+    "category": "National",
+    "description": "Ceremonial flag hoisting, march past by student houses, patriotic songs, and distribution of special merit recognition certificates.",
+    "imageUrl": "https://images.unsplash.com/photo-1532375810709-75b1da00537c?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "evt-3",
+    "title": "Annual Sports & Athletic Championship",
+    "date": "2026-12-15",
+    "time": "09:00 AM - 02:00 PM",
+    "venue": "Main Sports Ground",
+    "category": "Sports",
+    "description": "Exciting track races, long jump, badminton matches, tug-of-war, and relay contests across all age divisions.",
+    "imageUrl": "https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=800&q=80"
+  }
+]
+

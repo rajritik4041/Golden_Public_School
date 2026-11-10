@@ -1,0 +1,75 @@
+[
+  {
+    "id": "gal-1",
+    "title": "Interactive Smart Classroom Learning",
+    "category": "Classroom Activities",
+    "imageUrl": "https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=1200&q=80",
+    "caption": "Students engaged in collaborative classroom discussions and multimedia assisted lessons.",
+    "published": true
+  },
+  {
+    "id": "gal-2",
+    "title": "School Campus & Morning Assembly Ground",
+    "category": "School Campus",
+    "imageUrl": "https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=1200&q=80",
+    "caption": "Spacious and green school campus courtyard where morning assembly and community gatherings are held.",
+    "published": true
+  },
+  {
+    "id": "gal-3",
+    "title": "Annual Athletic Meet & Track Race",
+    "category": "Sports",
+    "imageUrl": "https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=1200&q=80",
+    "caption": "Students demonstrating athletic endurance, team spirit, and sportsmanship on the sports field.",
+    "published": true
+  },
+  {
+    "id": "gal-4",
+    "title": "Traditional Dance & Cultural Fest",
+    "category": "Cultural Events",
+    "imageUrl": "https://images.unsplash.com/photo-1607453998774-d533f65dac99?auto=format&fit=crop&w=1200&q=80",
+    "caption": "Students presenting vibrant traditional folk dance during the annual cultural celebration.",
+    "published": true
+  },
+  {
+    "id": "gal-5",
+    "title": "Hands-on Science Model Exhibition",
+    "category": "Student Activities",
+    "imageUrl": "https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=1200&q=80",
+    "caption": "Budding young scientists demonstrating working models of water conservation and solar circuits.",
+    "published": true
+  },
+  {
+    "id": "gal-6",
+    "title": "Independence Day Flag Hoisting Ceremony",
+    "category": "Celebrations",
+    "imageUrl": "https://images.unsplash.com/photo-1532375810709-75b1da00537c?auto=format&fit=crop&w=1200&q=80",
+    "caption": "Proud patriotic observance with the tricolor flag hoisting, national anthem, and student speeches.",
+    "published": true
+  },
+  {
+    "id": "gal-7",
+    "title": "School Reading & Reference Corner",
+    "category": "School Campus",
+    "imageUrl": "https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=1200&q=80",
+    "caption": "Students exploring rich storybooks, bilingual encyclopedias, and literature in the library corner.",
+    "published": true
+  },
+  {
+    "id": "gal-8",
+    "title": "Creative Art & Craft Workshop",
+    "category": "Student Activities",
+    "imageUrl": "https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=1200&q=80",
+    "caption": "Children exploring watercolor painting, clay modeling, and indigenous handicraft skills.",
+    "published": true
+  },
+  {
+    "id": "gal-9",
+    "title": "Computer & Digital Literacy Lab",
+    "category": "Classroom Activities",
+    "imageUrl": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1200&q=80",
+    "caption": "Basic ICT training helping students acquire foundational computer literacy and keyboarding skills.",
+    "published": true
+  }
+]
+

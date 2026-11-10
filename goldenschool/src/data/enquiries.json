@@ -1,0 +1,35 @@
+[
+  {
+    "parentName": "wewerwer",
+    "studentName": "werwer",
+    "targetClass": "Class 1",
+    "phone": "9236134041",
+    "email": "rajritik.9236@gmail.com",
+    "message": "werwerew",
+    "id": "enq-1794298765316",
+    "status": "New",
+    "createdAt": "2026-11-10T08:19:25.316Z"
+  },
+  {
+    "id": "enq-1",
+    "parentName": "Amit Kumar Singh",
+    "studentName": "Aarav Singh",
+    "targetClass": "Class 4",
+    "phone": "9838123456",
+    "email": "amit.singh@example.com",
+    "message": "Interested in admission procedure, bus facility from Robertsganj town, and document verification schedule.",
+    "status": "New",
+    "createdAt": "2026-11-08T09:30:00.000Z"
+  },
+  {
+    "id": "enq-2",
+    "parentName": "Sunita Devi",
+    "studentName": "Pooja Patel",
+    "targetClass": "Class 1",
+    "phone": "9415654321",
+    "email": "",
+    "message": "Enquiring about admission criteria for Class 1 and school uniform availability.",
+    "status": "Contacted",
+    "createdAt": "2026-11-05T14:15:00.000Z"
+  }
+]

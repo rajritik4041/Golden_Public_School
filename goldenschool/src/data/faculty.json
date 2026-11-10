@@ -1,0 +1,57 @@
+[
+  {
+    "id": "fac-1",
+    "name": "Rajdev Maurya",
+    "designation": "School Head & Administrator",
+    "subject": "Institutional Leadership & Social Sciences",
+    "experience": "15+ Years in Educational Administration",
+    "imageUrl": "https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=600&q=80",
+    "bio": "Guiding Golden Future Public School with a steadfast commitment to moral integrity, disciplined learning, and rural education empowerment in Sonbhadra district."
+  },
+  {
+    "id": "fac-2",
+    "name": "Senior Academic Coordinator",
+    "designation": "Head of Primary Academics",
+    "subject": "Mathematics & Science",
+    "experience": "10+ Years Teaching Experience",
+    "imageUrl": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600&q=80",
+    "bio": "Focuses on building fundamental arithmetic reasoning, curiosity-based inquiry, and engaging peer learning across Classes 1 to 5."
+  },
+  {
+    "id": "fac-3",
+    "name": "Language Department In-Charge",
+    "designation": "Senior Teacher (Languages)",
+    "subject": "English & Hindi Literature",
+    "experience": "8+ Years Teaching Experience",
+    "imageUrl": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=600&q=80",
+    "bio": "Promotes bilingual fluency, expressive reading, creative writing, and public speaking confidence among young scholars."
+  },
+  {
+    "id": "fac-4",
+    "name": "Environmental & Social Studies Faculty",
+    "designation": "Upper Primary Educator",
+    "subject": "Social Studies & Environmental Education",
+    "experience": "7+ Years Teaching Experience",
+    "imageUrl": "https://images.unsplash.com/photo-1580894732444-8ecded7900cd?auto=format&fit=crop&w=600&q=80",
+    "bio": "Dedicated to instilling civic responsibility, environmental awareness, and a deep understanding of Indian heritage."
+  },
+  {
+    "id": "fac-5",
+    "name": "Sports & Physical Education Instructor",
+    "designation": "Physical Education Teacher",
+    "subject": "Physical Training & Athletics",
+    "experience": "6+ Years in Youth Physical Training",
+    "imageUrl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=80",
+    "bio": "Mentors students in outdoor sports, track disciplines, yoga, and drills to ensure active physical and mental health."
+  },
+  {
+    "id": "fac-6",
+    "name": "ICT & Foundational Computing Guide",
+    "designation": "Computer Studies Instructor",
+    "subject": "Computer Literacy & Educational Technology",
+    "experience": "5+ Years Educational Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80",
+    "bio": "Introduces young minds to essential computer literacy, typing skills, digital ethics, and interactive learning tools."
+  }
+]
+
